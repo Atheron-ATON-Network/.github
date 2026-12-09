@@ -10,6 +10,19 @@
 
 ---
 
+## Where ATON Lab is listed
+
+ATON Lab is the public test network: chain id **28667** (`0x6ffb`), native coin **ATHR**, RPC `https://wallet-rpc-lab.aton-chain.com/wallet`, explorer [explorer.aton-chain.com/lab](https://explorer.aton-chain.com/lab). Track each listing here:
+
+| Registry | What it feeds | Status |
+|---|---|---|
+| [ethereum-lists/chains #9158](https://github.com/ethereum-lists/chains/pull/9158) | chainid.network, Trezor, Coinbase Wallet, Rabby, Rainbow and most wallets' network lists | Open, waiting for a maintainer to approve CI |
+| [DefiLlama/chainlist #3470](https://github.com/DefiLlama/chainlist/pull/3470) | chainlist.org's add-to-wallet list | Open, waiting for maintainer review |
+
+More listings (viem, Foundry, Sourcify, wallets and chain indexes) are added here as they are submitted.
+
+---
+
 ## Read this before opening a pull request
 
 **We are not accepting outside pull requests right now.**
